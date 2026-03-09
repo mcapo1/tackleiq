@@ -1,0 +1,19 @@
+# AFL Data Fetcher — requirements.in
+# Compile with: uv pip compile requirements.in -o requirements.txt
+
+# HTTP + scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Data
+pandas>=2.1.0
+
+# R .rda file reader (for AFLTables + Footywire pre-built datasets)
+rdata>=0.10.0
+
+# Scheduling (for afl_updater.py --schedule)
+schedule>=1.2.0
+
+# Workflow orchestration (Prefect 3)
+prefect>=3.0.0
